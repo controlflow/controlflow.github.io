@@ -5,7 +5,7 @@ Proceed to my [personal dev blog](https://controlflow.github.io).
 Install Ruby 4.0 (see `.ruby-version`), then run:
 
 ```sh
-gem install bundler -v 4.1.0
+gem install bundler -v 4.1.1
 bundle install
 bundle exec jekyll serve
 ```
